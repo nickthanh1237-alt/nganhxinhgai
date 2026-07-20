@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xin lỗi NgAnh</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial,sans-serif;
+    text-align:center;
+    overflow:hidden;
+}
+
+h1{
+    padding:20px;
+}
+
+button{
+    padding:12px 24px;
+    margin:10px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+#yes{
+    background:pink;
+}
+
+#no{
+    position:absolute;
+}
+</style>
+</head>
+
+<body>
+
+<h1>NgAnh cute nhất trần đời cho anh xin lỗi 🥺❤️</h1>
+
+<button id="yes">Tha lỗi ngay 😙</button>
+<button id="no">Tha lỗi sau 😏</button>
+
+<script>
+const noBtn = document.getElementById("no");
+
+noBtn.addEventListener("mouseover", () => {
+  const x = Math.random() * (window.innerWidth - 120);
+  const y = Math.random() * (window.innerHeight - 60);
+
+  noBtn.style.left = x + "px";
+  noBtn.style.top = y + "px";
+});
+
+document.getElementById("yes").onclick = () => {
+  alert("Yayy ❤️ NgAnh đã tha lỗi cho anh rồi nèee 🥰");
+};
+</script>
+
+</body>
+</html>
